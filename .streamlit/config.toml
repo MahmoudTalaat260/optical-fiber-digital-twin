@@ -1,0 +1,59 @@
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+# ------------------------------------------------------------------------------------
+# Engineering-instrument dark theme (slate surfaces, single blue accent, Inter type)
+# ------------------------------------------------------------------------------------
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E2E8F0"
+linkColor = "#60A5FA"
+borderColor = "#22304A"
+codeBackgroundColor = "#111A2E"
+codeTextColor = "#CBD5E1"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+headingFontSizes = ["26px", "20px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.45rem"
+metricValueFontWeight = 600
+linkUnderline = false
+paddingTop = "1.5rem"
+
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+chartCategoricalColors = ["#60A5FA", "#34D399", "#F59E0B", "#F87171", "#A78BFA", "#22D3EE", "#94A3B8", "#FB923C"]
+
+dataframeBorderColor = "#22304A"
+dataframeHeaderBackgroundColor = "#16223A"
+dataframeHeaderTextColor = "#F1F5F9"
+
+[theme.sidebar]
+backgroundColor = "#0E1626"
+secondaryBackgroundColor = "#16223A"
+codeBackgroundColor = "#16223A"
+codeTextColor = "#CBD5E1"
+textColor = "#E2E8F0"
+borderColor = "#22304A"
+primaryColor = "#3B82F6"
+linkColor = "#60A5FA"
+paddingTop = "1rem"

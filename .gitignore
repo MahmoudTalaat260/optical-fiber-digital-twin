@@ -1,0 +1,28 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & local secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Generated report artifacts (app.py computes everything live and never reads from outputs/;
+# run `python main.py` locally anytime to regenerate all 10 PNGs and Markdown/CSV tables)
+outputs/
